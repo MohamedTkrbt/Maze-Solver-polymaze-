@@ -30,7 +30,6 @@ The navigation system uses the **RSLB (Right, Straight, Left, Back)** strategy t
 | Color Sensor       | TCS34725 (I2C)                    |
 | Motors             | High-speed micro metal gearmotors |
 
-**Hardware Note:** The custom PCB includes footprints for Time-of-Flight (ToF) sensors. However, these sensors are not currently implemented in the firmware. Line detection and navigation rely entirely on the multiplexed infrared sensor array.
 
 ## 📌 Pin Configuration
 
